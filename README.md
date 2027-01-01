@@ -52,6 +52,14 @@ Explore the interactive Tableau dashboards to view the visual analysis of Cyclis
 
 [**View Interactive Dashboards on Tableau Public**](https://public.tableau.com/app/profile/rebecca.otaruo/viz/CyclisticBikeShareAnalysisGoogleCapstoneProject/cyclisticBike-ShareAnalysis)
 
+### Dashboard 1: Cyclistic Bike Share Analysis
+
+![Cyclistic Dashboard 1](Cyclistic_dashboard_1.png)
+
+### Dashboard 2: Riding Patterns and Preferences
+
+![Cyclistic Dashboard 2](Cyclistic_dashboard_2.png)
+
 ## 💡 6. Top 3 Data-Driven Recommendations
 
 **1. Target Marketing During Peak Summer Months (July–August)**
@@ -68,7 +76,11 @@ Explore the interactive Tableau dashboards to view the visual analysis of Cyclis
 
 ## 📄 7. Project Presentation
 
-Presentation PDF link will be added after uploading the slide deck.
+[View Cyclistic Project Presentation (PDF)](Cyclistic_Presentation.pdf)
+
+[View Cyclistic Analysis Documentation (PDF)](Cyclistic_Bike_Share_Analysis_Documentation.pdf)
+
+[View SQL Queries](Cyclistic_bigquery_analysis.sql)
 
 ## 📬 8. Contact
 
