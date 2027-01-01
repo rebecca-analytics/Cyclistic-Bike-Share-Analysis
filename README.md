@@ -88,7 +88,7 @@ Explore the interactive Tableau dashboards to view the visual analysis of Cyclis
 
 **Email:** otaruorebecca@gmail.com
 
-**LinkedIn:** [Connect with me on LinkedIn](YOUR_LINKEDIN_URL)
+**LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/rebecca-otaruo)
 
 
 
